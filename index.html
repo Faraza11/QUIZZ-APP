@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz App</title>
+<link rel="stylesheet" href="stye.css">
+</head>
+<body>
+<div class="quiz-container fade">
+  <h1>Quick Quiz 🧠</h1>
+  <h2>Test Your knowledge</h2>
+  <div id="quiz">
+    <div class="question" id="question">Question text</div>
+    <div class="options">
+      <button class="option" id="a" onclick="selectOption('a')">A</button>
+      <button class="option" id="b" onclick="selectOption('b')">B</button>
+      <button class="option" id="c" onclick="selectOption('c')">C</button>
+      <button class="option" id="d" onclick="selectOption('d')">D</button>
+    </div>
+  </div>
+
+  <div class="result" id="result">
+    <h2 id="score"></h2>
+    <p id="message"></p>
+    <button class="try-again" onclick="restartQuiz()">🔁 Try Again</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

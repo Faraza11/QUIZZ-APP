@@ -1,0 +1,88 @@
+body{
+ font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+    color: #1d0ee9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  .quiz-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+  }
+
+  h1 {
+    margin-bottom: 1rem;
+  }
+  h2{
+    margin-bottom: 0.6rem;
+    color: brown;
+  }
+
+  .question {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  button.option {
+    background: rgba(4, 238, 109, 0.959);
+    border: none;
+    border-radius: 10px;
+    padding: 0.8rem;
+    font-size: 1rem;
+    color: black;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  button.option:hover {
+    background: rgba(255, 255, 255, 0.4);
+  }
+
+  .result {
+    display: none;
+  }
+
+  .result h2 {
+    margin-bottom: 0.5rem;
+  }
+
+  .try-again {
+    background: #fff;
+    color: #4e54c8;
+    border: none;
+    border-radius: 10px;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.3s;
+  }
+
+  .try-again:hover {
+    background: #ddd;
+  }
+
+  .fade {
+    animation: fadeIn 0.5s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
